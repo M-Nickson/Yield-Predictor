@@ -7,7 +7,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.metrics import mean_squared_error
 
 
-DATA_PATH = r"c:\Users\ANTONY\Desktop\maize_yield_dataset_20000 (1).csv"
+DATA_PATH = r"C:\Users\mokam\Documents\Yield-Predictor\Yield-Predictor\backend\maize_yield_dataset.csv"
 
 
 try:

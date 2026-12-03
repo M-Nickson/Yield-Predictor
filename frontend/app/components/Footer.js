@@ -10,7 +10,7 @@ export default function Footer() {
         <div style={styles.section}>
           <h4 style={styles.heading}>
             <span style={{ marginRight: "8px" }}></span> 
-            CORN<span>-CAST</span> 
+            MAVUNO<span>-AI</span> 
           </h4>
           <p style={styles.text}>
             Revolutionizing agricultural productivity through precision data 
@@ -42,14 +42,14 @@ export default function Footer() {
           <h4 style={styles.heading}>Connect</h4>
           <p style={styles.text}>
             Email:{" "}
-            <a href="mailto:antonymwangiw85@gmail.com" style={styles.highlightLink}>
-              antonymwangiw85@gmail.com
+            <a href="mailto:NICKSONMWANGI138@gmail.com" style={styles.highlightLink}>
+              NICKSONMWANGI138@gmail.com
             </a>
           </p>
           <p style={styles.text}>
             Phone:{" "}
-            <a href="tel:+254711668298" style={styles.highlightLink}>
-              +254 711 668 298
+            <a href="tel:+254733531947" style={styles.highlightLink}>
+              +254 733 531 947
             </a>
           </p>
         </div>
