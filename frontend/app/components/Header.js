@@ -152,7 +152,7 @@ export default function Header() {
 
           .logout-btn {
             background-color: #fef2f2;
-            color: #dc2626;
+            color: #c51f1f;
             border: 1px solid #fee2e2;
             padding: 8px 16px;
             border-radius: 6px;
