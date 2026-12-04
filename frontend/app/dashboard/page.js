@@ -30,11 +30,11 @@ import {
 const styles = {
   container: { display: "flex", flexDirection: "column", minHeight: "100vh", fontFamily: "'Inter', system-ui, sans-serif" },
   lightTheme: {
-    bg: { background: "#F8FAFC" },
+    bg: { background: "#eff5fa" },
     card: { background: "#FFFFFF", boxShadow: "0 1px 3px rgba(0,0,0,0.05)" },
     sidebar: { background: "#FFFFFF", borderRight: "1px solid #E2E8F0" },
     text: { color: "#1E293B" },
-    textSecondary: { color: "#64748B" },
+    textSecondary: { color: "#5d6c81" },
     tableHeader: { background: "#F8FAFC" },
     viewBtn: { background: "#F1F5F9", color: "#334155" }
   },
